@@ -102,8 +102,17 @@ class Main {
 	 *
 	 * Sea n la cantidad de caracteres de la entrada
 	 *
-	 * 1) Recorrido para cargar pila y cola: O(n)
-	 * 2) Comparacion entre pila y cola: O(n)
+	 * 	1) Recorrido para cargar pila y cola: O(n)
+	 * 	2) Comparacion entre pila y cola: O(n)
+	 *
+	 * Justificacion:
+	 * 	- En el primer recorrido, cada caracter se procesa una sola vez.
+	 * 	- Las operaciones push, offer, pop y poll son O(1) en promedio.
+	 * 	- En la comparacion, cada caracter almacenado se extrae y compara una sola vez.
+	 * 	- No hay bucles anidados sobre n, solo recorridos secuenciales.
+	 *
+	 * En resumen se hacen dos recorridos lineales sobre la entrada.
+	 * Por eso, el tiempo total crece de forma lineal: O(n).
 	 *
 	 * Complejidad temporal total: O(n)
 	 *
